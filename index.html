@@ -202,6 +202,9 @@
 
   .btn-primary:hover { background: var(--teal2); transform: translateY(-1px); }
 
+  .hero-testnet-note { margin-top: 14px; font-size: 0.8rem; opacity: 0.7; }
+  .waitlist-try { margin-top: -6px; font-size: 0.9rem; }
+  .waitlist-try a { color: inherit; font-weight: 600; text-decoration: underline; }
   .btn-ghost {
     background: transparent;
     color: var(--snow);
@@ -657,7 +660,7 @@
     <li><a href="#founder">Founder</a></li>
     <li><a href="#waitlist">Join Waitlist</a></li>
   </ul>
-  <a href="#waitlist" class="nav-cta">Join Waitlist</a>
+  <a href="app/" class="nav-cta" id="nav-launch-app">Launch App</a>
 </nav>
 
 <!-- HERO -->
@@ -667,9 +670,11 @@
   <div class="hero-sub">The $300 trillion market that still runs on paper.</div>
   <p class="hero-desc">DLOI replaces the broken CRE transaction process with on-chain Letters of Intent, RLUSD auto-escrow, AI-drafted contracts, Title NFT transfer at closing, and RWA tokenization — all on the XRP Ledger.</p>
   <div class="hero-actions">
-    <a href="#waitlist" class="btn-primary">Join the Waitlist</a>
+    <a href="app/" class="btn-primary" id="hero-launch-app">Launch the App →</a>
     <a href="https://www.loom.com/share/c5115600bf8c4397b6edaaf9ad1e980d" target="_blank" class="btn-ghost">Watch Demo →</a>
+    <a href="#waitlist" class="btn-ghost">Join Waitlist</a>
   </div>
+  <p class="hero-testnet-note">Live demo on XRPL Testnet · one-tap demo accounts · no sign-up or real funds needed</p>
   <div class="stats">
     <div class="stat">
       <span class="stat-val">$300T</span>
@@ -875,6 +880,7 @@
     <div class="section-eyebrow" style="justify-content:center;display:flex;">Early Access</div>
     <h2>Be first on XRPL.</h2>
     <p>DLOI is currently in development heading to XRPL Mainnet. Join the waitlist for early access — brokers, investors, attorneys, and title companies welcome.</p>
+    <p class="waitlist-try">Want to see it now? <a href="app/">Try the live testnet demo →</a></p>
     <div class="waitlist-form">
       <input type="email" class="waitlist-input" placeholder="your@email.com" id="email-input">
       <button class="btn-primary" onclick="handleWaitlist()">Join</button>
@@ -890,7 +896,12 @@
     <li><a href="https://github.com/dloiplatform/DLOI-Platform" target="_blank">GitHub</a></li>
     <li><a href="https://www.linkedin.com/company/dloi-platform/" target="_blank">LinkedIn</a></li>
     <li><a href="mailto:volkan@dloi.io">volkan@dloi.io</a></li>
+    <li><a href="app/">Launch App</a></li>
+    <li><a href="app/#/legal/terms">Terms</a></li>
+    <li><a href="app/#/legal/privacy">Privacy</a></li>
+    <li><a href="app/#/legal/risk">Risk Disclosure</a></li>
   </ul>
+  <div class="footer-copy" style="margin-bottom:6px">The DLOI app is a demonstration on the XRP Ledger Testnet. Testnet assets have no value. Nothing on this site is an offer to sell or a solicitation to buy any security.</div>
   <div class="footer-copy">© 2026 DLOI Platform, Inc. · Patent Pending · Built on XRPL</div>
 </footer>
 
@@ -904,9 +915,9 @@ function handleWaitlist() {
     return;
   }
   msg.style.color = '#3AAB72';
-  msg.textContent = '✓ You are on the list. We will be in touch.';
+  msg.textContent = 'Opening your email app — press Send to join the list. Or email volkan@dloi.io directly.';
   document.getElementById('email-input').value = '';
-  // Send to mailto as fallback
+  // No backend yet: the request is sent as an email from the visitor's mail app.
   window.location.href = 'mailto:volkan@dloi.io?subject=DLOI Waitlist&body=Please add me to the DLOI waitlist: ' + email;
 }
 
