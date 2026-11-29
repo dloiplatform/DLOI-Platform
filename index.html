@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>DLOI — Digital Letters of Intent for Commercial Real Estate</title>
 <meta name="description" content="DLOI is an early-stage platform for commercial real estate letters of intent and earnest-money escrow on the XRP Ledger. Try the live demo on XRPL Testnet." />
-<meta name="theme-color" content="#020609" />
+<meta name="theme-color" content="#ffffff" />
 <link rel="icon" href="app/icons/icon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="app/icons/icon-192.png" />
 <meta property="og:title" content="DLOI — Digital Letters of Intent" />
@@ -20,9 +20,9 @@
 </script>
 <style>
   :root {
-    --void: #020609; --panel: #07111a; --panel2: #0c1824; --line: rgba(138,155,176,.16);
-    --gold: #c9a96e; --gold-dim: rgba(201,169,110,.12); --jade: #3aab72; --cyan: #00b4d8;
-    --text: #e9eef4; --muted: #8a9bb0; --err: #e06c6c;
+    --void: #f3f5f8; --panel: #ffffff; --panel2: #ffffff; --line: #dde3eb; --navy: #0b1f3a;
+    --gold: #9c7636; --gold-dim: rgba(156,118,54,.12); --jade: #1d8253; --cyan: #0a6e96;
+    --text: #0f1f33; --muted: #5a6a7e; --body: #3f4f63; --err: #c0432a;
     --serif: "Playfair Display", Georgia, serif; --sans: "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif; --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
   }
   * { box-sizing: border-box; }
@@ -37,13 +37,13 @@
   h1 em { color: var(--gold); font-style: italic; }
   h2 { font-size: clamp(1.7rem, 4vw, 2.5rem); }
   h3 { font-size: 1.25rem; }
-  p { margin: 0 0 1rem; color: #c9d3de; }
+  p { margin: 0 0 1rem; color: var(--body); }
   .eyebrow { font: 500 .74rem/1.4 var(--mono); letter-spacing: .16em; text-transform: uppercase; color: var(--cyan); margin-bottom: 14px; }
 
-  nav.top { position: sticky; top: 0; z-index: 10; background: rgba(2,6,9,.88); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+  nav.top { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.94); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
   nav.top .wrap { display: flex; align-items: center; gap: 22px; height: 64px; }
-  .logo { font: 700 1.5rem var(--serif); color: var(--text); letter-spacing: .03em; text-decoration: none !important; }
-  .logo span { color: var(--cyan); }
+  .logo { font: 700 1.5rem var(--serif); color: var(--navy); letter-spacing: .03em; text-decoration: none !important; }
+  .logo span { color: var(--gold); }
   nav.top .links { display: flex; gap: 20px; margin-left: auto; font-weight: 500; }
   nav.top .links a { color: var(--muted); }
   nav.top .links a:hover { color: var(--text); text-decoration: none; }
@@ -51,11 +51,12 @@
 
   .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 13px 22px; border-radius: 10px; font: 600 1rem var(--sans); border: 1px solid transparent; cursor: pointer; text-decoration: none !important; transition: transform .15s, filter .15s; }
   .btn:hover { transform: translateY(-1px); filter: brightness(1.08); }
-  .btn.gold { background: var(--gold); color: var(--void); }
-  .btn.ghost { background: transparent; color: var(--text); border-color: var(--line); }
+  .btn.gold { background: var(--navy); color: #fff; }
+  .btn.ghost { background: #fff; color: var(--text); border-color: #c8d1dc; }
   .btn.sm { padding: 9px 16px; font-size: .92rem; }
 
-  .hero { padding: 88px 0 72px; background: radial-gradient(ellipse 70% 60% at 20% 0%, rgba(0,180,216,.10), transparent), radial-gradient(ellipse 60% 60% at 90% 30%, rgba(201,169,110,.10), transparent); }
+  .hero { padding: 88px 0 72px; background: linear-gradient(180deg, #ffffff, #eef3f9); border-bottom: 1px solid var(--line); }
+  h1 { color: var(--navy); } h2 { color: var(--navy); }
   .hero p.lead { font-size: 1.2rem; max-width: 720px; }
   .hero .actions { display: flex; gap: 12px; flex-wrap: wrap; margin: 26px 0 14px; }
   .note { font-size: .86rem; color: var(--muted); }
@@ -65,9 +66,9 @@
   .grid { display: grid; gap: 18px; }
   .g3 { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
   .g5 { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
-  .card { background: linear-gradient(160deg, var(--panel2), var(--panel)); border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px; box-shadow: 0 1px 2px rgba(15,31,51,.06); }
   .card .ico { font-size: 1.6rem; margin-bottom: 10px; }
-  .card p { color: #b6c2cf; margin: 0; font-size: .98rem; }
+  .card p { color: var(--body); margin: 0; font-size: .98rem; }
   .card h3 { margin-bottom: .4rem; }
 
   .steps { counter-reset: s; }
@@ -76,29 +77,29 @@
   .step .tag { font: 500 .68rem var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--jade); }
   .step .tag.next { color: var(--muted); }
 
-  .role h3 { color: var(--gold); font-size: 1.1rem; }
-  .role ul { margin: 8px 0 0; padding-left: 18px; color: #b6c2cf; font-size: .95rem; }
+  .role h3 { color: var(--navy); font-size: 1.1rem; }
+  .role ul { margin: 8px 0 0; padding-left: 18px; color: var(--body); font-size: .95rem; }
   .role li { margin-bottom: 4px; }
 
   .split { display: grid; grid-template-columns: 1.1fr .9fr; gap: 36px; align-items: start; }
   @media (max-width: 860px) { .split { grid-template-columns: 1fr; } }
-  .callout { border-left: 3px solid var(--gold); padding: 6px 0 6px 16px; margin: 18px 0; color: #c9d3de; }
+  .callout { border-left: 3px solid var(--gold); padding: 6px 0 6px 16px; margin: 18px 0; color: var(--body); }
 
   .founder { display: flex; gap: 22px; align-items: flex-start; }
-  .avatar { flex: none; width: 84px; height: 84px; border-radius: 50%; display: grid; place-items: center; background: var(--gold-dim); color: var(--gold); font: 700 1.6rem var(--serif); border: 1px solid rgba(201,169,110,.4); }
+  .avatar { flex: none; width: 84px; height: 84px; border-radius: 50%; display: grid; place-items: center; background: var(--navy); color: #fff; font: 700 1.6rem var(--serif); border: 1px solid rgba(201,169,110,.4); }
 
   form .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
   @media (max-width: 600px) { form .row2 { grid-template-columns: 1fr; } }
   label { display: block; font-size: .85rem; font-weight: 600; color: var(--muted); margin-bottom: 14px; }
-  input, select, textarea { width: 100%; margin-top: 6px; background: var(--void); color: var(--text); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font: 1rem var(--sans); }
+  input, select, textarea { width: 100%; margin-top: 6px; background: #fff; color: var(--text); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font: 1rem var(--sans); }
   input:focus, select:focus, textarea:focus { outline: 2px solid rgba(0,180,216,.5); border-color: transparent; }
   textarea { min-height: 120px; resize: vertical; }
-  .check { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; color: #b6c2cf; }
+  .check { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; color: var(--body); }
   .check input { width: auto; margin-top: 4px; }
   #contact-status { margin-top: 12px; font-size: .95rem; min-height: 1.4em; }
   #contact-status.ok { color: var(--jade); } #contact-status.err { color: var(--err); }
 
-  footer { border-top: 1px solid var(--line); padding: 40px 0 56px; color: var(--muted); font-size: .88rem; }
+  footer { border-top: 1px solid var(--line); padding: 40px 0 56px; color: var(--muted); font-size: .88rem; background: #fff; }
   footer .links { display: flex; gap: 18px; flex-wrap: wrap; margin: 12px 0 18px; }
   footer .links a { color: var(--muted); }
   footer .disclaimer { max-width: 860px; font-size: .8rem; line-height: 1.6; }
@@ -135,7 +136,7 @@
     <p style="max-width:760px">Commercial deals still start with PDFs, email threads and wire instructions. DLOI is building a single workflow where the terms, the earnest money and the people involved stay connected, with a tamper-evident record on a public ledger.</p>
     <div class="grid g3" style="margin-top:28px">
       <div class="card"><div class="ico">📝</div><h3>Digital LOI</h3><p>Price, earnest money, due diligence, closing timeline and contingencies as structured terms. The buyer e-signs, and a SHA-256 fingerprint of the terms is anchored on the XRP Ledger, so anyone can check they weren't changed.</p></div>
-      <div class="card"><div class="ico">🔐</div><h3>Earnest-money escrow</h3><p>Once the seller accepts, earnest money is locked in a native XRP Ledger escrow and released after its time condition is met, with every step visible on the ledger. In the demo this uses test XRP.</p></div>
+      <div class="card"><div class="ico">🔐</div><h3>Earnest-money escrow</h3><p>When the buyer submits a DLOI, earnest money is locked in a native XRP Ledger escrow and released once its time condition is met, with every step visible on the ledger. In the demo this uses test XRP.</p></div>
       <div class="card"><div class="ico">💬</div><h3>Deal room</h3><p>Buyer, seller, brokers and invited partners share one room: messages, a status timeline, ledger records and notifications when something changes.</p></div>
     </div>
   </div>
@@ -146,8 +147,8 @@
     <div class="eyebrow">How it works</div>
     <h2>LOI → Escrow → Closing</h2>
     <div class="grid g3 steps" style="margin-top:28px">
-      <div class="card step"><div class="tag">In the demo today</div><h3>Letter of intent</h3><p>The buyer picks a listing, sets terms and e-signs. DLOI hashes the terms and anchors the fingerprint on the XRP Ledger. The seller can accept, counter or reject in the deal room.</p></div>
-      <div class="card step"><div class="tag">In the demo today</div><h3>Escrow</h3><p>On acceptance, the buyer's wallet creates an XRPL escrow for the earnest money. The ledger holds it until the release condition is met, then EscrowFinish delivers it to the seller.</p></div>
+      <div class="card step"><div class="tag">In the demo today</div><h3>Letter of intent</h3><p>The buyer picks a listing, sets terms and e-signs after a (mock) identity check. DLOI hashes the terms and records the fingerprint on the XRP Ledger. The seller can accept, counter or reject in the deal room.</p></div>
+      <div class="card step"><div class="tag">In the demo today</div><h3>Escrow</h3><p>Along with the DLOI, the buyer's wallet creates an XRPL escrow for the earnest money. The seller accepts in the deal room; once the release condition is met, EscrowFinish delivers the funds.</p></div>
       <div class="card step"><div class="tag next">On the roadmap</div><h3>Closing</h3><p>Purchase-agreement drafting with attorney review, title coordination and a closing checklist tied to the same deal record. These are planned, not yet built.</p></div>
     </div>
   </div>
@@ -180,8 +181,8 @@
     <div class="card">
       <h3>See it on the ledger</h3>
       <p style="margin-bottom:14px">In the demo, every anchored DLOI and every escrow links to its transaction on the public XRPL Testnet explorer.</p>
-      <ul style="color:#b6c2cf;padding-left:18px;margin:0 0 18px">
-        <li><span class="mono">AccountSet</span> + memo: the DLOI's SHA-256 fingerprint</li>
+      <ul style="color:var(--body);padding-left:18px;margin:0 0 18px">
+        <li><span class="mono">Payment</span> (1 drop) + memo: the DLOI's SHA-256 fingerprint</li>
         <li><span class="mono">EscrowCreate</span>: earnest money locked</li>
         <li><span class="mono">EscrowFinish</span>: earnest money released</li>
       </ul>
