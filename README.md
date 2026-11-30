@@ -1,24 +1,25 @@
-DLOI — Digital Letter of Intent
-The world's first blockchain-native commercial real estate transaction platform built on the XRP Ledger.
-What DLOI Does
+# DLOI — Digital Letter of Intent
 
-On-chain Digital Letter of Intent submission with AI drafting in 60 seconds
-RLUSD auto-escrow via XRPL smart contract at LOI submission
-AI-drafted Purchase and Sale Agreements with certified attorney review
-Title NFT minting and atomic transfer at closing on XRPL
-RWA tokenization under Reg D 506(b) with monthly RLUSD distributions
-12 commercial real estate asset classes on one platform
-47-day close reduced to 4.2 days
+DLOI is an early-stage platform for commercial real estate transactions on the XRP Ledger.
+This repository hosts the public website at [dloi.io](https://dloi.io) and the demo app at [dloi.io/app](https://dloi.io/app/).
 
-Built On
+## What the demo does
 
-XRP Ledger — 3.8 second finality, $0.000012 per transaction
-RLUSD — Primary settlement currency, 1:1 USD, audited monthly by Ripple Labs
-Claude AI — Contract drafting and predictive analytics
+- Submit a digital letter of intent (LOI) on a sample listing.
+- Record the LOI's fingerprint on the **XRP Ledger test network**.
+- Lock an earnest deposit in XRPL native escrow on the test network, then release it.
+- Track the deal in a deal room with messages and status updates.
 
-Founder
+The demo runs on the XRPL **test network only**. Test assets have no monetary value and no real funds move.
+Listings and figures in the demo are demo data. Tokenization screens are concept illustrations.
 
-Volkan Halilov — 10 years CRE transactions, $500M+ deal exposure, blockchain since 2015
-Contact
+Nothing here is an offer to sell, or a solicitation of an offer to buy, any security, and nothing here is legal,
+tax or investment advice.
 
-volkan@dloi.io | dloi.io
+Patent pending.
+
+## Contact
+
+volkan@dloi.io · [dloi.io](https://dloi.io)
+
+© 2026 DLOI Platform, Inc.
